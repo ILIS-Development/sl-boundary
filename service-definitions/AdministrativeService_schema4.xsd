@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" targetNamespace="http://webservices.sola.org/transferobjects/administrative/" xmlns:tns="http://webservices.sola.org/transferobjects/administrative/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns2="http://webservices.sola.org/transferobjects/casemanagement/" xmlns:ns1="http://webservices.sola.org/transferobjects/" xmlns:ns4="http://webservices.sola.org/transferobjects/digitalarchive/" xmlns:ns3="http://webservices.sola.org/transferobjects/cadastre/">
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/" schemaLocation="AdministrativeService_schema5.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/casemanagement/" schemaLocation="AdministrativeService_schema2.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/cadastre/" schemaLocation="AdministrativeService_schema3.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/digitalarchive/" schemaLocation="AdministrativeService_schema1.xsd"/>
+
+  <xs:complexType name="sysRegManagementParamsTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractTO">
+        <xs:sequence>
+          <xs:element name="fromDate" type="xs:dateTime" minOccurs="0"/>
+          <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="toDate" type="xs:dateTime" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sysRegProgressTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="block" type="xs:string" minOccurs="0"/>
+          <xs:element name="totAppLod" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totAppPDisp" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totIssuedCertificate" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totParcLoaded" type="xs:string" minOccurs="0"/>
+          <xs:element name="totPrepCertificate" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totRecObj" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totSolvedObj" type="xs:decimal" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="baUnitTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="baUnitNotationList" type="tns:baUnitNotationTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="cadastreObjectList" type="ns3:cadastreObjectTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="calculatedAreaSize" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="childBaUnits" type="tns:relatedBaUnitInfoTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="description" type="xs:string" minOccurs="0"/>
+          <xs:element name="landUseCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="locked" type="xs:boolean"/>
+          <xs:element name="name" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameFirstpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="parentBaUnits" type="tns:relatedBaUnitInfoTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="partyList" type="ns2:partyTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="pendingActionCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="rrrList" type="tns:rrrTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="sourceList" type="ns2:sourceTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="stateLandStatusCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="statusCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="typeCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="valuationList" type="tns:valuationTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="baUnitNotationTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+          <xs:element name="changeTime" type="xs:dateTime" minOccurs="0"/>
+          <xs:element name="changeUser" type="xs:string" minOccurs="0"/>
+          <xs:element name="locked" type="xs:boolean"/>
+          <xs:element name="notationDate" type="xs:dateTime" minOccurs="0"/>
+          <xs:element name="notationText" type="xs:string" minOccurs="0"/>
+          <xs:element name="referenceNr" type="xs:string" minOccurs="0"/>
+          <xs:element name="sourceList" type="ns2:sourceTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="statusCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="transactionId" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="relatedBaUnitInfoTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractVersionedTO">
+        <xs:sequence>
+          <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+          <xs:element name="relatedBaUnit" type="tns:baUnitBasicTO" minOccurs="0"/>
+          <xs:element name="relatedBaUnitId" type="xs:string" minOccurs="0"/>
+          <xs:element name="relationCode" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="baUnitBasicTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractTO">
+        <xs:sequence>
+          <xs:element name="area" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="description" type="xs:string" minOccurs="0"/>
+          <xs:element name="id" type="xs:string" minOccurs="0"/>
+          <xs:element name="name" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameFirstpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="rowVersion" type="xs:int"/>
+          <xs:element name="stateLandStatusCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="statusCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="transactionId" type="xs:string" minOccurs="0"/>
+          <xs:element name="typeCode" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="rrrTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="amount" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="concatenatedName" type="xs:string" minOccurs="0"/>
+          <xs:element name="conditionsList" type="tns:conditionForRrrTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="dueDate" type="xs:dateTime" minOccurs="0"/>
+          <xs:element name="expirationDate" type="xs:dateTime" minOccurs="0"/>
+          <xs:element name="locked" type="xs:boolean"/>
+          <xs:element name="mortgageInterestRate" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="mortgageRanking" type="xs:int" minOccurs="0"/>
+          <xs:element name="mortgageTypeCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="notation" type="tns:baUnitNotationTO" minOccurs="0"/>
+          <xs:element name="nr" type="xs:string" minOccurs="0"/>
+          <xs:element name="primary" type="xs:boolean"/>
+          <xs:element name="registrationDate" type="xs:dateTime" minOccurs="0"/>
+          <xs:element name="rightHolderList" type="ns2:partySummaryTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="rrrShareList" type="tns:rrrShareTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="rrrSubTypeCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="share" type="xs:double" minOccurs="0"/>
+          <xs:element name="sourceList" type="ns2:sourceTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="statusCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="transactionId" type="xs:string" minOccurs="0"/>
+          <xs:element name="typeCode" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="conditionForRrrTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="conditionCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="conditionQuantity" type="xs:int"/>
+          <xs:element name="conditionUnit" type="xs:string" minOccurs="0"/>
+          <xs:element name="customConditionName" type="xs:string" minOccurs="0"/>
+          <xs:element name="customConditionText" type="xs:string" minOccurs="0"/>
+          <xs:element name="rrrId" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="rrrShareTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractVersionedTO">
+        <xs:sequence>
+          <xs:element name="denominator" type="xs:short" minOccurs="0"/>
+          <xs:element name="nominator" type="xs:short" minOccurs="0"/>
+          <xs:element name="rightHolderList" type="ns2:partySummaryTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="rrrId" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="valuationTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="amount" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="baUnitBasic" type="tns:baUnitBasicTO" minOccurs="0"/>
+          <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+          <xs:element name="description" type="xs:string" minOccurs="0"/>
+          <xs:element name="nr" type="xs:string" minOccurs="0"/>
+          <xs:element name="source" type="xs:string" minOccurs="0"/>
+          <xs:element name="sourceList" type="ns2:sourceTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="transactionId" type="xs:string" minOccurs="0"/>
+          <xs:element name="typeCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="valuationDate" type="xs:dateTime" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sysRegManagementTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="area" type="xs:string" minOccurs="0"/>
+          <xs:element name="counter" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="descr" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sysRegPubDisStateLandTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="agricultural" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+          <xs:element name="commercial" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="industrial" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="landUsecode" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameFirstpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="objections" type="xs:string" minOccurs="0"/>
+          <xs:element name="publicNotificationDuration" type="xs:string" minOccurs="0"/>
+          <xs:element name="residential" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="size" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="value" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sysRegGenderTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="parcel" type="xs:string" minOccurs="0"/>
+          <xs:element name="totEntity" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totFem" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totJoint" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totMale" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totMixed" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totNull" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="total" type="xs:decimal" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="baUnitAreaTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+          <xs:element name="calculatedAreaSize" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="size" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="typeCode" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sysRegPubDisOwnerNameTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="agricultural" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+          <xs:element name="commercial" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="industrial" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="landUsecode" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameFirstpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="objections" type="xs:string" minOccurs="0"/>
+          <xs:element name="publicNotificationDuration" type="xs:string" minOccurs="0"/>
+          <xs:element name="residential" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="size" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="value" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sysRegStatusTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="appCertificate" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="appCompPDispNoCert" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="appIncDoc" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="appLodgedNoSP" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="appLodgedSP" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="appPDisp" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="appPendObj" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="appPrLand" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="appPubLand" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="block" type="xs:string" minOccurs="0"/>
+          <xs:element name="SPnoApp" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totApp" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="totSurvPar" type="xs:decimal" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sysRegPubDisParcelNameTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+          <xs:element name="concatenatedName" type="xs:string" minOccurs="0"/>
+          <xs:element name="landUsecode" type="xs:string" minOccurs="0"/>
+          <xs:element name="name" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameFirstpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="objections" type="xs:string" minOccurs="0"/>
+          <xs:element name="publicNotificationDuration" type="xs:string" minOccurs="0"/>
+          <xs:element name="size" type="xs:decimal" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+</xs:schema>
+

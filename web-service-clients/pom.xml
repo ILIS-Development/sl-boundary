@@ -74,13 +74,16 @@
                 <artifactId>jaxws-maven-plugin</artifactId>
                 <version>2.3</version>
                 <configuration>   
-                    <wsdlDirectory>${basedir}/../wsdl</wsdlDirectory>
+                    <wsdlDirectory>${basedir}/../service-definitions</wsdlDirectory>
                     <sourceDestDir>${project.build.directory}/generated-sources/jaxws-wsimport</sourceDestDir>
                     <xnocompile>true</xnocompile>             
                     <extension>true</extension>       
                     <catalog>${basedir}/src/jax-ws-catalog.xml</catalog>
                     <verbose>true</verbose>
                     <xdebug>true</xdebug>    
+                    <vmArgs>
+                        <vmArg>-Djavax.xml.accessExternalSchema=all</vmArg>
+                    </vmArgs>
                 </configuration>
                 <executions>
                     <execution>
@@ -420,11 +423,6 @@
     </build>
     <pluginRepositories>
         <pluginRepository>
-            <name>java.net</name>
-            <id>java.net</id>
-            <url>http://download.java.net/maven/2/</url>
-        </pluginRepository>
-        <pluginRepository>
             <id>jboss-public-repository-group</id>
             <name>JBoss Public Maven Repository Group</name>
             <url>https://repository.jboss.org/nexus/content/groups/public</url>
@@ -436,17 +434,6 @@
             <id>jboss-public-repository-group</id>
             <name>JBoss Public Maven Repository Group</name>
             <url>https://repository.jboss.org/nexus/content/groups/public</url>
-        </repository>
-        <repository>
-            <url>http://download.java.net/maven/2/</url>
-            <id>metro</id>
-            <layout>default</layout>
-            <name>Repository for library Library[metro]</name>
-        </repository>
-        <repository>
-            <id>spring-ext</id>
-            <name>Spring Repository Extension</name>
-            <url>https://springframework.svn.sourceforge.net/svnroot/springframework/repos/repo-ext/</url>
         </repository>
     </repositories>
 </project>

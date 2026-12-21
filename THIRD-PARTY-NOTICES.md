@@ -7,3 +7,4 @@ licences. The licence shown is the one stated in the file itself, unless noted. 
 | Files | Component | Copyright | Licence |
 |---|---|---|---|
 | `no-interent-wsdl/xmlmime.xml` | XML schema for media types (xmlmime) | W3C (not stated in the file) | Not stated in the file |
+| `service-definitions/xmlmime.xml` | XML schema for media types (xmlmime) | W3C (not stated in the file) | Not stated in the file |

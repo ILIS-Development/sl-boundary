@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" targetNamespace="http://webservices.sola.org/referencedata" xmlns:tns="http://webservices.sola.org/referencedata" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns2="http://webservices.sola.org/transferobjects/" xmlns:ns1="http://webservices.sola.org/transferobjects/referencedata/" xmlns:ns3="http://webservices.sola.org/faults/">
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/referencedata/" schemaLocation="ReferencedataService_schema1.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/" schemaLocation="ReferencedataService_schema2.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/faults/" schemaLocation="ReferencedataService_schema4.xsd"/>
+
+  <xs:element name="CheckConnection" type="tns:CheckConnection"/>
+
+  <xs:element name="CheckConnectionResponse" type="tns:CheckConnectionResponse"/>
+
+  <xs:element name="GetApplicationActionTypes" type="tns:GetApplicationActionTypes"/>
+
+  <xs:element name="GetApplicationActionTypesResponse" type="tns:GetApplicationActionTypesResponse"/>
+
+  <xs:element name="GetApplicationStatusTypes" type="tns:GetApplicationStatusTypes"/>
+
+  <xs:element name="GetApplicationStatusTypesResponse" type="tns:GetApplicationStatusTypesResponse"/>
+
+  <xs:element name="GetAuthorityTypes" type="tns:GetAuthorityTypes"/>
+
+  <xs:element name="GetAuthorityTypesResponse" type="tns:GetAuthorityTypesResponse"/>
+
+  <xs:element name="GetAvailabilityStatusList" type="tns:GetAvailabilityStatusList"/>
+
+  <xs:element name="GetAvailabilityStatusListResponse" type="tns:GetAvailabilityStatusListResponse"/>
+
+  <xs:element name="GetBaUnitRelTypes" type="tns:GetBaUnitRelTypes"/>
+
+  <xs:element name="GetBaUnitRelTypesResponse" type="tns:GetBaUnitRelTypesResponse"/>
+
+  <xs:element name="GetBaUnitTypes" type="tns:GetBaUnitTypes"/>
+
+  <xs:element name="GetBaUnitTypesResponse" type="tns:GetBaUnitTypesResponse"/>
+
+  <xs:element name="GetBrSeverityTypes" type="tns:GetBrSeverityTypes"/>
+
+  <xs:element name="GetBrSeverityTypesResponse" type="tns:GetBrSeverityTypesResponse"/>
+
+  <xs:element name="GetBrTechnicalTypes" type="tns:GetBrTechnicalTypes"/>
+
+  <xs:element name="GetBrTechnicalTypesResponse" type="tns:GetBrTechnicalTypesResponse"/>
+
+  <xs:element name="GetBrValidationTargetTypes" type="tns:GetBrValidationTargetTypes"/>
+
+  <xs:element name="GetBrValidationTargetTypesResponse" type="tns:GetBrValidationTargetTypesResponse"/>
+
+  <xs:element name="GetCadastreObjectTypes" type="tns:GetCadastreObjectTypes"/>
+
+  <xs:element name="GetCadastreObjectTypesResponse" type="tns:GetCadastreObjectTypesResponse"/>
+
+  <xs:element name="GetChangeStatuTypes" type="tns:GetChangeStatuTypes"/>
+
+  <xs:element name="GetChangeStatuTypesResponse" type="tns:GetChangeStatuTypesResponse"/>
+
+  <xs:element name="GetChecklistGroups" type="tns:GetChecklistGroups"/>
+
+  <xs:element name="GetChecklistGroupsResponse" type="tns:GetChecklistGroupsResponse"/>
+
+  <xs:element name="GetChecklistItems" type="tns:GetChecklistItems"/>
+
+  <xs:element name="GetChecklistItemsResponse" type="tns:GetChecklistItemsResponse"/>
+
+  <xs:element name="GetCommunicationTypes" type="tns:GetCommunicationTypes"/>
+
+  <xs:element name="GetCommunicationTypesResponse" type="tns:GetCommunicationTypesResponse"/>
+
+  <xs:element name="GetGenderTypes" type="tns:GetGenderTypes"/>
+
+  <xs:element name="GetGenderTypesResponse" type="tns:GetGenderTypesResponse"/>
+
+  <xs:element name="GetHierarchyLevels" type="tns:GetHierarchyLevels"/>
+
+  <xs:element name="GetHierarchyLevelsResponse" type="tns:GetHierarchyLevelsResponse"/>
+
+  <xs:element name="GetIdTypes" type="tns:GetIdTypes"/>
+
+  <xs:element name="GetIdTypesResponse" type="tns:GetIdTypesResponse"/>
+
+  <xs:element name="GetLandUseTypes" type="tns:GetLandUseTypes"/>
+
+  <xs:element name="GetLandUseTypesResponse" type="tns:GetLandUseTypesResponse"/>
+
+  <xs:element name="GetMortgageTypes" type="tns:GetMortgageTypes"/>
+
+  <xs:element name="GetMortgageTypesResponse" type="tns:GetMortgageTypesResponse"/>
+
+  <xs:element name="GetNegotiateStatusTypes" type="tns:GetNegotiateStatusTypes"/>
+
+  <xs:element name="GetNegotiateStatusTypesResponse" type="tns:GetNegotiateStatusTypesResponse"/>
+
+  <xs:element name="GetNegotiateTypes" type="tns:GetNegotiateTypes"/>
+
+  <xs:element name="GetNegotiateTypesResponse" type="tns:GetNegotiateTypesResponse"/>
+
+  <xs:element name="GetNotationStatusTypes" type="tns:GetNotationStatusTypes"/>
+
+  <xs:element name="GetNotationStatusTypesResponse" type="tns:GetNotationStatusTypesResponse"/>
+
+  <xs:element name="GetNotifyRelationshipTypes" type="tns:GetNotifyRelationshipTypes"/>
+
+  <xs:element name="GetNotifyRelationshipTypesResponse" type="tns:GetNotifyRelationshipTypesResponse"/>
+
+  <xs:element name="GetObjectionStatusTypes" type="tns:GetObjectionStatusTypes"/>
+
+  <xs:element name="GetObjectionStatusTypesResponse" type="tns:GetObjectionStatusTypesResponse"/>
+
+  <xs:element name="GetPartyRoles" type="tns:GetPartyRoles"/>
+
+  <xs:element name="GetPartyRolesResponse" type="tns:GetPartyRolesResponse"/>
+
+  <xs:element name="GetPartyTypes" type="tns:GetPartyTypes"/>
+
+  <xs:element name="GetPartyTypesResponse" type="tns:GetPartyTypesResponse"/>
+
+  <xs:element name="GetPresentationFormTypes" type="tns:GetPresentationFormTypes"/>
+
+  <xs:element name="GetPresentationFormTypesResponse" type="tns:GetPresentationFormTypesResponse"/>
+
+  <xs:element name="GetPublicDisplayItemStatusTypes" type="tns:GetPublicDisplayItemStatusTypes"/>
+
+  <xs:element name="GetPublicDisplayItemStatusTypesResponse" type="tns:GetPublicDisplayItemStatusTypesResponse"/>
+
+  <xs:element name="GetPublicDisplayItemTypes" type="tns:GetPublicDisplayItemTypes"/>
+
+  <xs:element name="GetPublicDisplayItemTypesResponse" type="tns:GetPublicDisplayItemTypesResponse"/>
+
+  <xs:element name="GetRRRGroupTypes" type="tns:GetRRRGroupTypes"/>
+
+  <xs:element name="GetRRRGroupTypesResponse" type="tns:GetRRRGroupTypesResponse"/>
+
+  <xs:element name="GetRRRTypes" type="tns:GetRRRTypes"/>
+
+  <xs:element name="GetRRRTypesResponse" type="tns:GetRRRTypesResponse"/>
+
+  <xs:element name="GetRegistrationStatusTypes" type="tns:GetRegistrationStatusTypes"/>
+
+  <xs:element name="GetRegistrationStatusTypesResponse" type="tns:GetRegistrationStatusTypesResponse"/>
+
+  <xs:element name="GetRequestCategoryTypes" type="tns:GetRequestCategoryTypes"/>
+
+  <xs:element name="GetRequestCategoryTypesResponse" type="tns:GetRequestCategoryTypesResponse"/>
+
+  <xs:element name="GetRequestDisplayGroups" type="tns:GetRequestDisplayGroups"/>
+
+  <xs:element name="GetRequestDisplayGroupsResponse" type="tns:GetRequestDisplayGroupsResponse"/>
+
+  <xs:element name="GetRequestTypes" type="tns:GetRequestTypes"/>
+
+  <xs:element name="GetRequestTypesResponse" type="tns:GetRequestTypesResponse"/>
+
+  <xs:element name="GetRrrSubTypes" type="tns:GetRrrSubTypes"/>
+
+  <xs:element name="GetRrrSubTypesResponse" type="tns:GetRrrSubTypesResponse"/>
+
+  <xs:element name="GetServiceActionTypes" type="tns:GetServiceActionTypes"/>
+
+  <xs:element name="GetServiceActionTypesResponse" type="tns:GetServiceActionTypesResponse"/>
+
+  <xs:element name="GetServiceStatusTypes" type="tns:GetServiceStatusTypes"/>
+
+  <xs:element name="GetServiceStatusTypesResponse" type="tns:GetServiceStatusTypesResponse"/>
+
+  <xs:element name="GetSourceBaUnitRelationTypes" type="tns:GetSourceBaUnitRelationTypes"/>
+
+  <xs:element name="GetSourceBaUnitRelationTypesResponse" type="tns:GetSourceBaUnitRelationTypesResponse"/>
+
+  <xs:element name="GetSourceTypes" type="tns:GetSourceTypes"/>
+
+  <xs:element name="GetSourceTypesResponse" type="tns:GetSourceTypesResponse"/>
+
+  <xs:element name="GetStateLandStatusTypes" type="tns:GetStateLandStatusTypes"/>
+
+  <xs:element name="GetStateLandStatusTypesResponse" type="tns:GetStateLandStatusTypesResponse"/>
+
+  <xs:element name="GetTypeActions" type="tns:GetTypeActions"/>
+
+  <xs:element name="GetTypeActionsResponse" type="tns:GetTypeActionsResponse"/>
+
+  <xs:element name="GetValuationTypes" type="tns:GetValuationTypes"/>
+
+  <xs:element name="GetValuationTypesResponse" type="tns:GetValuationTypesResponse"/>
+
+  <xs:element name="OptimisticLockingFault" nillable="true" type="ns3:faultInfoBean"/>
+
+  <xs:element name="SOLAAccessFault" nillable="true" type="ns3:faultInfoBean"/>
+
+  <xs:element name="SOLAFault" nillable="true" type="ns3:faultInfoBean"/>
+
+  <xs:element name="UnhandledFault" nillable="true" type="ns3:faultInfoBean"/>
+
+  <xs:element name="getConditionTypes" type="tns:getConditionTypes"/>
+
+  <xs:element name="getConditionTypesResponse" type="tns:getConditionTypesResponse"/>
+
+  <xs:element name="saveReferenceData" type="tns:saveReferenceData"/>
+
+  <xs:element name="saveReferenceDataResponse" type="tns:saveReferenceDataResponse"/>
+
+  <xs:complexType name="GetPartyRoles">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPartyRolesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:partyRoleTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSourceTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSourceTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sourceTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRRRTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRRRTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:rrrTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRegistrationStatusTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRegistrationStatusTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:registrationStatusTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CheckConnection">
+    <xs:sequence/>
+  </xs:complexType>
+
+  <xs:complexType name="CheckConnectionResponse">
+    <xs:sequence>
+      <xs:element name="return" type="xs:boolean"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetCommunicationTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetCommunicationTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:communicationTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRRRGroupTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRRRGroupTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:rrrGroupTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetTypeActions">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetTypeActionsResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:typeActionTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetChecklistItems">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetChecklistItemsResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:checklistItemTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetChecklistGroups">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetChecklistGroupsResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:checklistGroupTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPublicDisplayItemTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPublicDisplayItemTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:publicDisplayItemTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRrrSubTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRrrSubTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:rrrSubTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetChangeStatuTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetChangeStatuTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:changeStatusTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetMortgageTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetMortgageTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:mortgageTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="getConditionTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="getConditionTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:conditionTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBrSeverityTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBrSeverityTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:brSeverityTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetAvailabilityStatusList">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetAvailabilityStatusListResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:availabilityStatusTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBrTechnicalTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBrTechnicalTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:brTechnicalTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetNegotiateStatusTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetNegotiateStatusTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:negotiateStatusTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="saveReferenceData">
+    <xs:sequence>
+      <xs:element name="arg0" type="ns2:abstractCodeTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="saveReferenceDataResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns2:abstractCodeTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBrValidationTargetTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBrValidationTargetTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:brValidationTargetTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSourceBaUnitRelationTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSourceBaUnitRelationTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sourceBaUnitRelationTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetServiceActionTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetServiceActionTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:serviceActionTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPartyTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPartyTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:partyTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetApplicationStatusTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetApplicationStatusTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:applicationStatusTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitRelTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitRelTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitRelTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetStateLandStatusTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetStateLandStatusTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:stateLandStatusTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRequestCategoryTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRequestCategoryTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:requestCategoryTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetNegotiateTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetNegotiateTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:negotiateTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetApplicationActionTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetApplicationActionTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:applicationActionTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetLandUseTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetLandUseTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:landUseTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetObjectionStatusTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetObjectionStatusTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:objectionStatusTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRequestTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRequestTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:requestTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetServiceStatusTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetServiceStatusTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:serviceStatusTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetCadastreObjectTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetCadastreObjectTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:cadastreObjectTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetNotationStatusTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetNotationStatusTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:notationStatusTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetIdTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetIdTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:idTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetGenderTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetGenderTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:genderTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetHierarchyLevels">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetHierarchyLevelsResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:hierarchyLevelTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetAuthorityTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetAuthorityTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:authorityTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPresentationFormTypes">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPresentationFormTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:presentationFormTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetValuationTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetValuationTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:valuationTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetNotifyRelationshipTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetNotifyRelationshipTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:notifyRelationshipTypeTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPublicDisplayItemStatusTypes">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetPublicDisplayItemStatusTypesResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:publicDisplayItemStatusTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRequestDisplayGroups">
+    <xs:sequence>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetRequestDisplayGroupsResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:requestDisplayGroupTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>
+

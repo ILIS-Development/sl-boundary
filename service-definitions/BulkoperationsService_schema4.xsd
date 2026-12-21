@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" targetNamespace="http://webservices.sola.org/transferobjects/cadastre/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns1="http://webservices.sola.org/transferobjects/">
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/" schemaLocation="BulkoperationsService_schema5.xsd"/>
+
+  <xs:complexType name="spatialUnitTemporaryTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractIdTO">
+        <xs:sequence>
+          <xs:element name="cadastreObjectTypeCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="geom" type="xs:base64Binary" minOccurs="0"/>
+          <xs:element name="label" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameFirstpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+          <xs:element name="officialArea" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="transactionId" type="xs:string" minOccurs="0"/>
+          <xs:element name="typeCode" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+</xs:schema>
+
