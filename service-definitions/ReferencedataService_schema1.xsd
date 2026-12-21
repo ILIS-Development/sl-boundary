@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" targetNamespace="http://webservices.sola.org/transferobjects/referencedata/" xmlns:tns="http://webservices.sola.org/transferobjects/referencedata/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns1="http://webservices.sola.org/transferobjects/">
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/" schemaLocation="ReferencedataService_schema2.xsd"/>
+
+  <xs:complexType name="partyRoleTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="baUnitTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sourceTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence>
+          <xs:element name="forRegistration" type="xs:boolean"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="rrrTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence>
+          <xs:element name="partyRequired" type="xs:boolean"/>
+          <xs:element name="primary" type="xs:boolean"/>
+          <xs:element name="rrrGroupTypeCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="rrrPanelCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="shareCheck" type="xs:boolean"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="registrationStatusTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="communicationTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="rrrGroupTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="typeActionTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="checklistItemTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence>
+          <xs:element name="displayOrder" type="xs:int"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="checklistGroupTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence>
+          <xs:element name="checklistItemList" type="tns:checklistGroupTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="publicDisplayItemTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="rrrSubTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence>
+          <xs:element name="rrrTypeCode" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="changeStatusTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="mortgageTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="conditionTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="brSeverityTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="availabilityStatusTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="brTechnicalTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="negotiateStatusTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="brValidationTargetTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="sourceBaUnitRelationTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="serviceActionTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="partyTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="applicationStatusTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="baUnitRelTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="stateLandStatusTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="requestCategoryTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="negotiateTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="applicationActionTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="landUseTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="objectionStatusTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="requestTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence>
+          <xs:element name="areaBaseFee" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="baseFee" type="xs:decimal" minOccurs="0"/>
+          <xs:element name="displayGroupCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="displayOrder" type="xs:int"/>
+          <xs:element name="notationTemplate" type="xs:string" minOccurs="0"/>
+          <xs:element name="nrDaysToComplete" type="xs:int"/>
+          <xs:element name="nrPropertiesRequired" type="xs:int"/>
+          <xs:element name="requestCategoryCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="rrrTypeCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="servicePanelCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="sourceTypeCodes" type="tns:requestTypeSourceTypeTO" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+          <xs:element name="typeActionCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="valueBaseFee" type="xs:decimal" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="requestTypeSourceTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractVersionedTO">
+        <xs:sequence>
+          <xs:element name="requestTypeCode" type="xs:string" minOccurs="0"/>
+          <xs:element name="sourceTypeCode" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="serviceStatusTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="cadastreObjectTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="notationStatusTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="idTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="genderTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="hierarchyLevelTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="authorityTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="presentationFormTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="valuationTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="notifyRelationshipTypeTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="publicDisplayItemStatusTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="requestDisplayGroupTO">
+    <xs:complexContent>
+      <xs:extension base="ns1:abstractCodeTO">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+</xs:schema>
+

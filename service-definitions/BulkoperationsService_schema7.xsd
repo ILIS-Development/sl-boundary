@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" targetNamespace="http://webservices.sola.org/bulkoperations" xmlns:ns5="http://webservices.sola.org/faults/" xmlns:tns="http://webservices.sola.org/bulkoperations" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns2="http://webservices.sola.org/transferobjects/transaction/" xmlns:ns1="http://webservices.sola.org/transferobjects/casemanagement/" xmlns:ns4="http://webservices.sola.org/transferobjects/cadastre/" xmlns:ns3="http://webservices.sola.org/transferobjects/">
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/casemanagement/" schemaLocation="BulkoperationsService_schema3.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/transaction/" schemaLocation="BulkoperationsService_schema1.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/" schemaLocation="BulkoperationsService_schema5.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/cadastre/" schemaLocation="BulkoperationsService_schema4.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/faults/" schemaLocation="BulkoperationsService_schema6.xsd"/>
+
+  <xs:element name="CheckConnection" type="tns:CheckConnection"/>
+
+  <xs:element name="CheckConnectionResponse" type="tns:CheckConnectionResponse"/>
+
+  <xs:element name="GetTransactionBulkOperationSpatial" type="tns:GetTransactionBulkOperationSpatial"/>
+
+  <xs:element name="GetTransactionBulkOperationSpatialResponse" type="tns:GetTransactionBulkOperationSpatialResponse"/>
+
+  <xs:element name="OptimisticLockingFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:element name="RejectTransaction" type="tns:RejectTransaction"/>
+
+  <xs:element name="RejectTransactionResponse" type="tns:RejectTransactionResponse"/>
+
+  <xs:element name="SOLAAccessFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:element name="SOLAFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:element name="SOLAValidationFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:element name="SaveTransactionBulkOperationSource" type="tns:SaveTransactionBulkOperationSource"/>
+
+  <xs:element name="SaveTransactionBulkOperationSourceResponse" type="tns:SaveTransactionBulkOperationSourceResponse"/>
+
+  <xs:element name="SaveTransactionBulkOperationSpatial" type="tns:SaveTransactionBulkOperationSpatial"/>
+
+  <xs:element name="SaveTransactionBulkOperationSpatialResponse" type="tns:SaveTransactionBulkOperationSpatialResponse"/>
+
+  <xs:element name="UnhandledFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:complexType name="RejectTransaction">
+    <xs:sequence>
+      <xs:element name="transactionId" type="xs:string" minOccurs="0"/>
+      <xs:element name="rowVersion" type="xs:int"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="RejectTransactionResponse">
+    <xs:sequence>
+      <xs:element name="return" type="xs:boolean"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveTransactionBulkOperationSource">
+    <xs:sequence>
+      <xs:element name="transactionTO" type="ns2:transactionBulkOperationSourceTO" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveTransactionBulkOperationSourceResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns3:validationResult" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CheckConnection">
+    <xs:sequence/>
+  </xs:complexType>
+
+  <xs:complexType name="CheckConnectionResponse">
+    <xs:sequence>
+      <xs:element name="return" type="xs:boolean"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetTransactionBulkOperationSpatial">
+    <xs:sequence>
+      <xs:element name="transactionId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetTransactionBulkOperationSpatialResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns2:transactionBulkOperationSpatialTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveTransactionBulkOperationSpatial">
+    <xs:sequence>
+      <xs:element name="transactionTO" type="ns2:transactionBulkOperationSpatialTO" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveTransactionBulkOperationSpatialResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns3:validationResult" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>
+

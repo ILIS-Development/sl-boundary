@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" targetNamespace="http://webservices.sola.org/administrative" xmlns:ns5="http://webservices.sola.org/faults/" xmlns:tns="http://webservices.sola.org/administrative" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns2="http://webservices.sola.org/transferobjects/cadastre/" xmlns:ns1="http://webservices.sola.org/transferobjects/administrative/" xmlns:ns4="http://webservices.sola.org/transferobjects/" xmlns:ns3="http://webservices.sola.org/transferobjects/casemanagement/">
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/administrative/" schemaLocation="AdministrativeService_schema4.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/cadastre/" schemaLocation="AdministrativeService_schema3.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/casemanagement/" schemaLocation="AdministrativeService_schema2.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/transferobjects/" schemaLocation="AdministrativeService_schema5.xsd"/>
+
+  <xs:import namespace="http://webservices.sola.org/faults/" schemaLocation="AdministrativeService_schema6.xsd"/>
+
+  <xs:element name="AssignTeam" type="tns:AssignTeam"/>
+
+  <xs:element name="AssignTeamResponse" type="tns:AssignTeamResponse"/>
+
+  <xs:element name="CancelBaUnitTermination" type="tns:CancelBaUnitTermination"/>
+
+  <xs:element name="CancelBaUnitTerminationResponse" type="tns:CancelBaUnitTerminationResponse"/>
+
+  <xs:element name="CheckConnection" type="tns:CheckConnection"/>
+
+  <xs:element name="CheckConnectionResponse" type="tns:CheckConnectionResponse"/>
+
+  <xs:element name="CreateBaUnit" type="tns:CreateBaUnit"/>
+
+  <xs:element name="CreateBaUnitArea" type="tns:CreateBaUnitArea"/>
+
+  <xs:element name="CreateBaUnitAreaResponse" type="tns:CreateBaUnitAreaResponse"/>
+
+  <xs:element name="CreateBaUnitResponse" type="tns:CreateBaUnitResponse"/>
+
+  <xs:element name="GetBaUnitAreas" type="tns:GetBaUnitAreas"/>
+
+  <xs:element name="GetBaUnitAreasResponse" type="tns:GetBaUnitAreasResponse"/>
+
+  <xs:element name="GetBaUnitByCode" type="tns:GetBaUnitByCode"/>
+
+  <xs:element name="GetBaUnitByCodeResponse" type="tns:GetBaUnitByCodeResponse"/>
+
+  <xs:element name="GetBaUnitById" type="tns:GetBaUnitById"/>
+
+  <xs:element name="GetBaUnitByIdResponse" type="tns:GetBaUnitByIdResponse"/>
+
+  <xs:element name="GetBaUnitWithCadObject" type="tns:GetBaUnitWithCadObject"/>
+
+  <xs:element name="GetBaUnitWithCadObjectResponse" type="tns:GetBaUnitWithCadObjectResponse"/>
+
+  <xs:element name="GetBaUnitsByServiceId" type="tns:GetBaUnitsByServiceId"/>
+
+  <xs:element name="GetBaUnitsByServiceIdResponse" type="tns:GetBaUnitsByServiceIdResponse"/>
+
+  <xs:element name="GetSysRegGender" type="tns:GetSysRegGender"/>
+
+  <xs:element name="GetSysRegGenderResponse" type="tns:GetSysRegGenderResponse"/>
+
+  <xs:element name="GetSysRegManagement" type="tns:GetSysRegManagement"/>
+
+  <xs:element name="GetSysRegManagementResponse" type="tns:GetSysRegManagementResponse"/>
+
+  <xs:element name="GetSysRegProgress" type="tns:GetSysRegProgress"/>
+
+  <xs:element name="GetSysRegProgressResponse" type="tns:GetSysRegProgressResponse"/>
+
+  <xs:element name="GetSysRegPubDisOwnerNameByLocation" type="tns:GetSysRegPubDisOwnerNameByLocation"/>
+
+  <xs:element name="GetSysRegPubDisOwnerNameByLocationResponse" type="tns:GetSysRegPubDisOwnerNameByLocationResponse"/>
+
+  <xs:element name="GetSysRegPubDisParcelNameByLocation" type="tns:GetSysRegPubDisParcelNameByLocation"/>
+
+  <xs:element name="GetSysRegPubDisParcelNameByLocationResponse" type="tns:GetSysRegPubDisParcelNameByLocationResponse"/>
+
+  <xs:element name="GetSysRegPubDisStateLandByLocation" type="tns:GetSysRegPubDisStateLandByLocation"/>
+
+  <xs:element name="GetSysRegPubDisStateLandByLocationResponse" type="tns:GetSysRegPubDisStateLandByLocationResponse"/>
+
+  <xs:element name="GetSysRegStatus" type="tns:GetSysRegStatus"/>
+
+  <xs:element name="GetSysRegStatusResponse" type="tns:GetSysRegStatusResponse"/>
+
+  <xs:element name="GetValuations" type="tns:GetValuations"/>
+
+  <xs:element name="GetValuationsResponse" type="tns:GetValuationsResponse"/>
+
+  <xs:element name="OptimisticLockingFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:element name="PublicDisplay" type="tns:PublicDisplay"/>
+
+  <xs:element name="PublicDisplayResponse" type="tns:PublicDisplayResponse"/>
+
+  <xs:element name="SOLAAccessFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:element name="SOLAFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:element name="SOLAValidationFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:element name="SaveBaUnit" type="tns:SaveBaUnit"/>
+
+  <xs:element name="SaveBaUnitResponse" type="tns:SaveBaUnitResponse"/>
+
+  <xs:element name="SaveNotation" type="tns:SaveNotation"/>
+
+  <xs:element name="SaveNotationResponse" type="tns:SaveNotationResponse"/>
+
+  <xs:element name="SaveValuation" type="tns:SaveValuation"/>
+
+  <xs:element name="SaveValuationResponse" type="tns:SaveValuationResponse"/>
+
+  <xs:element name="SaveValuations" type="tns:SaveValuations"/>
+
+  <xs:element name="SaveValuationsResponse" type="tns:SaveValuationsResponse"/>
+
+  <xs:element name="TerminateBaUnit" type="tns:TerminateBaUnit"/>
+
+  <xs:element name="TerminateBaUnitResponse" type="tns:TerminateBaUnitResponse"/>
+
+  <xs:element name="UnhandledFault" nillable="true" type="ns5:faultInfoBean"/>
+
+  <xs:complexType name="GetSysRegProgress">
+    <xs:sequence>
+      <xs:element name="SysRegManagementParamsTO" type="ns1:sysRegManagementParamsTO" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegProgressResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sysRegProgressTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitById">
+    <xs:sequence>
+      <xs:element name="id" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitByIdResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CreateBaUnit">
+    <xs:sequence>
+      <xs:element name="serviceId" type="xs:string" minOccurs="0"/>
+      <xs:element name="baUnitTO" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CreateBaUnitResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegManagement">
+    <xs:sequence>
+      <xs:element name="SysRegManagementParamsTO" type="ns1:sysRegManagementParamsTO" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegManagementResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sysRegManagementTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitsByServiceId">
+    <xs:sequence>
+      <xs:element name="serviceId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitsByServiceIdResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegPubDisStateLandByLocation">
+    <xs:sequence>
+      <xs:element name="searchString" type="xs:string" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegPubDisStateLandByLocationResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sysRegPubDisStateLandTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="TerminateBaUnit">
+    <xs:sequence>
+      <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+      <xs:element name="serviceId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="TerminateBaUnitResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegGender">
+    <xs:sequence>
+      <xs:element name="params" type="xs:string" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegGenderResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sysRegGenderTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitAreas">
+    <xs:sequence>
+      <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitAreasResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitAreaTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegPubDisOwnerNameByLocation">
+    <xs:sequence>
+      <xs:element name="searchString" type="xs:string" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegPubDisOwnerNameByLocationResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sysRegPubDisOwnerNameTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="AssignTeam">
+    <xs:sequence>
+      <xs:element name="propertyList" type="ns1:baUnitBasicTO" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="teamId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="AssignTeamResponse">
+    <xs:sequence/>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegStatus">
+    <xs:sequence>
+      <xs:element name="SysRegManagementParamsTO" type="ns1:sysRegManagementParamsTO" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegStatusResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sysRegStatusTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CreateBaUnitArea">
+    <xs:sequence>
+      <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+      <xs:element name="baUnitTO" type="ns1:baUnitAreaTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CreateBaUnitAreaResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitAreaTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitWithCadObject">
+    <xs:sequence>
+      <xs:element name="nameFirstpart" type="xs:string" minOccurs="0"/>
+      <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+      <xs:element name="colist" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitWithCadObjectResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitByCode">
+    <xs:sequence>
+      <xs:element name="nameFirstpart" type="xs:string" minOccurs="0"/>
+      <xs:element name="nameLastpart" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetBaUnitByCodeResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetValuations">
+    <xs:sequence>
+      <xs:element name="serviceId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetValuationsResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:valuationTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="PublicDisplay">
+    <xs:sequence>
+      <xs:element name="params" type="xs:string" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="PublicDisplayResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns4:validationResult" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveValuation">
+    <xs:sequence>
+      <xs:element name="serviceId" type="xs:string" minOccurs="0"/>
+      <xs:element name="valuationTO" type="ns1:valuationTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveValuationResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:valuationTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveNotation">
+    <xs:sequence>
+      <xs:element name="notationTO" type="ns1:baUnitNotationTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveNotationResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitNotationTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveValuations">
+    <xs:sequence>
+      <xs:element name="itemList" type="ns1:valuationTO" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="serviceId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveValuationsResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:valuationTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CancelBaUnitTermination">
+    <xs:sequence>
+      <xs:element name="baUnitId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CancelBaUnitTerminationResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveBaUnit">
+    <xs:sequence>
+      <xs:element name="serviceId" type="xs:string" minOccurs="0"/>
+      <xs:element name="baUnitTO" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SaveBaUnitResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:baUnitTO" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegPubDisParcelNameByLocation">
+    <xs:sequence>
+      <xs:element name="searchString" type="xs:string" minOccurs="0"/>
+      <xs:element name="languageCode" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetSysRegPubDisParcelNameByLocationResponse">
+    <xs:sequence>
+      <xs:element name="return" type="ns1:sysRegPubDisParcelNameTO" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="CheckConnection">
+    <xs:sequence/>
+  </xs:complexType>
+
+  <xs:complexType name="CheckConnectionResponse">
+    <xs:sequence>
+      <xs:element name="return" type="xs:boolean"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>
+
